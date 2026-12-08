@@ -5,7 +5,7 @@ class Solution {
 
         for (int num : nums) rightSum += num;
 
-        int minDifference = Integer.MAX_VALUE;
+        long minDifference = Long.MAX_VALUE;
         int result = 0;
         for (int i = 0; i < n; i++) {
             leftSum += nums[i];
@@ -14,7 +14,7 @@ class Solution {
             long leftAvg = leftSum / (i + 1);
             long rightAvg = (i == n - 1) ? 0 : rightSum / (n - i - 1);
 
-            int difference = (int) Math.abs(leftAvg - rightAvg);
+            long difference = Math.abs(leftAvg - rightAvg);
 
             if (difference < minDifference) {
                 minDifference = difference;

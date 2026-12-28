@@ -923,6 +923,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0268-missing-number](https://github.com/AhmadDandeh/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0273-integer-to-english-words](https://github.com/AhmadDandeh/LeetCode-Solutions/tree/main/0273-integer-to-english-words/) | Hard |
 | [0292-nim-game](https://github.com/AhmadDandeh/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/AhmadDandeh/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0326-power-of-three](https://github.com/AhmadDandeh/LeetCode-Solutions/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/AhmadDandeh/LeetCode-Solutions/tree/main/0342-power-of-four/) | Easy |
 | [0343-integer-break](https://github.com/AhmadDandeh/LeetCode-Solutions/tree/main/0343-integer-break/) | Medium |
@@ -1751,6 +1752,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/AhmadDandeh/LeetCode-Solutions/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/AhmadDandeh/LeetCode-Solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [1025-divisor-game](https://github.com/AhmadDandeh/LeetCode-Solutions/tree/main/1025-divisor-game/) | Easy |
 | [2396-strictly-palindromic-number](https://github.com/AhmadDandeh/LeetCode-Solutions/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/AhmadDandeh/LeetCode-Solutions/tree/main/2419-longest-subarray-with-maximum-bitwise-and/) | Medium |
